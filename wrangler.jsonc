@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "koto-server",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-09-01",
+  // Buffer, for decoding audio and backup parts.
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  // R2 cloud backup removed in this fork: R2 needs a payment method on file,
+  // and dictation works fully without it (backup routes return 503).
+}
